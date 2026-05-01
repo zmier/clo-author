@@ -1,6 +1,6 @@
 # The Clo-Author: AI Research Architecture for Economics
 
-[![Version](https://img.shields.io/github/v/release/hugosantanna/clo-author?style=flat-square&color=b44dff&label=version)](CHANGELOG.md)
+[![[99 Assets/Images/31f23b9588b5b19e6c70d598c1f089b0_MD5.svg]]](CHANGELOG.md)
 
 > **Work in progress.** This repo is evolving as I learn, and I share it in case others find it useful and would like to build upon it. Expect rough edges.
 
